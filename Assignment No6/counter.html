@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter Application</title>
+    
+</head>
+<body style="height: 100%; width: 100%;background-color: rgb(132, 220, 255);">
+    <div style="height: 400px;width: 500px;background-color: white;margin-left: 400px;border-radius: 20px;">
+       <h1 style="margin-left: 100px;">Counter Application</h1>
+       <div style="height: 120px;width: 440px;background-color: rgb(201, 201, 201);margin-left: 30px;border-radius: 20px;">
+         <h1 id="inc" style="text-align: center;font-size: 100px;margin: auto;"><b>0</b></h1>
+       </div>
+       <button onclick="decrement()"style="background-color: red;color: aliceblue;margin-top: 20px;margin-left: 15px;height: 40px;width: 140px;border-radius: 10px;"><b>- Decrement</b></button>
+       <button onclick="increment()"style="background-color: green;color: aliceblue;margin-top: 20px;margin-left: 20px;height: 40px;width: 140px;border-radius: 10px;"><b>+ Increment</b></button>
+       <button onclick="reset()"style="background-color: rgba(128, 128, 128, 0.911);color: aliceblue;margin-top: 20px;margin-left: 20px;height: 40px;width: 140px;border-radius: 10px;"><b> Reset</b></button>
+        <div style="display: flex;margin-top: 20px;margin-left: 5px;">
+            <div style="height: 80px;width: 150px;background-color: rgb(205, 223, 240);;margin-left: 10px;border-radius: 10px;">
+          <h1 id="pos_h1" style="color: green;font-size: 20px;text-align: center;"><b>0</b></h1> 
+          <h3 style="color: black;text-align: center;margin-top: 20px;">(Positive Value)</h3>
+        </div>
+        <div style="height: 80px;width: 150px;background-color: rgb(205, 223, 240);margin-left: 20px;border-radius: 10px;">
+          <h1 id="neg_h1" style="color: red;font-size: 20px;text-align: center;"><b>0</b></h1>   
+          <h3 style="color: black;text-align: center;margin-top: 20px;">(Negative Value)</h3>
+        </div>
+        <div style="height: 80px;width: 150px;background-color:rgb(205, 223, 240);margin-left: 20px;border-radius: 10px;margin-right: 10px;">
+          <h1 id="res_h1" style="color: black;font-size: 20px;text-align: center;"><b>0</b></h1>   
+          <h3 style="color: black;text-align: center;margin-top: 20px;">(Zero Value)</h3>
+        </div>
+        </div>
+    </div>
+
+    <script>
+        let count=0;
+        
+        function decrement(){
+           count--;
+           document.getElementById("inc").innerHTML=count;
+           console.log("btn clicked--")
+           neg()
+            };
+
+         function increment(){
+           count++;
+           document.getElementById("inc").innerHTML=count;
+           console.log("btn clicked++")
+           pos()
+            };
+         function reset(){
+           count=0;
+           document.getElementById("inc").innerHTML=count;
+           console.log("btn reset")
+           res()
+            }; 
+            
+          function pos(){
+            if(count>0)
+             {
+                document.getElementById("pos_h1").innerText=count++
+             }
+          }  
+          function neg(){
+            if(count<0)
+            {
+             count--
+             document.getElementById("neg_h1").innerText=count--
+            }
+            }  
+          function res(){
+            if(count=0)
+            {
+             count=0
+             document.getElementById("res_h1").innerText
+            }
+            }  
+    </script>
+    
+</body>
+</html>
